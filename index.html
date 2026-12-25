@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Vidrocity | Vidraçaria e Molduras em Belo Horizonte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--az:#0d2a4d;--az2:#143a68;--am:#f4b400;--gelo:#eef2f5;--tx:#13202e;--mu:#586677}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Public Sans',sans-serif;color:var(--tx);background:var(--gelo);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1;letter-spacing:-.02em}
+.w{width:min(1160px,100% - 40px);margin:0 auto}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--am);color:#1a1300;font:700 16px 'Public Sans';text-decoration:none;border-radius:4px;border:2px solid var(--am)}
+.bt.line{background:transparent;color:var(--az);border-color:var(--az)}
+.dk{background:var(--az);color:#fff}
+.dk .bt.line{color:#fff;border-color:#fff}
+.hero{background:var(--az);color:#fff;display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.hero .pic{order:-1;aspect-ratio:4/3.4}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:32px 20px 44px;width:min(640px,100%)}
+.tag{font:600 13px 'Public Sans';letter-spacing:.14em;text-transform:uppercase;color:var(--am)}
+.hero h1{font-size:clamp(40px,11vw,76px);font-weight:800;margin:14px 0 18px}
+.hero p{color:#cbd8e6;max-width:46ch;margin-bottom:24px}
+.hero .bts{display:flex;flex-wrap:wrap;gap:12px}
+.nota{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:15px;color:#cbd8e6}
+.nota b{font:800 44px 'Bricolage Grotesque';color:var(--am);line-height:1}
+.faixa{background:var(--am);color:#1a1300;font:700 15px 'Public Sans'}
+.faixa .w{display:flex;flex-wrap:wrap;gap:6px 28px;padding:16px 0;justify-content:space-between}
+section{padding:68px 0}
+.h2{font-size:clamp(34px,8.5vw,56px);font-weight:800;margin-bottom:12px}
+.sub{color:var(--mu);max-width:52ch;margin-bottom:36px}
+.dk .sub{color:#b9c8d8}
+.sv{background:#fff;margin-bottom:22px;display:grid;grid-template-columns:minmax(0,1fr);border-bottom:4px solid var(--az)}
+.sv .pic{aspect-ratio:4/4.2;overflow:hidden}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:22px 22px 28px}.sv h3{font-size:30px;font-weight:700;margin:6px 0 10px}.sv p{color:var(--mu);margin-bottom:18px}
+.n{font:800 15px 'Bricolage Grotesque';color:var(--az2);background:var(--am);padding:2px 8px;border-radius:3px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1;overflow:hidden}.g img{width:100%;height:100%;object-fit:cover}
+.passos{display:grid;gap:0;counter-reset:p}
+.passo{padding:28px 0;border-top:1px solid #35557e;display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px}
+.passo::before{counter-increment:p;content:"0" counter(p);font:800 44px 'Bricolage Grotesque';color:var(--am);line-height:1}
+.passo h3{font-size:26px;margin-bottom:6px}.passo p{color:#b9c8d8}
+.rv{background:#fff;color:var(--tx);padding:26px 22px;margin-bottom:18px;border-left:5px solid var(--am)}
+.rv .st{color:#b57f00;letter-spacing:3px;font-size:20px;margin-bottom:10px}
+.rv blockquote p+p{margin-top:10px}
+.rv figcaption{margin-top:14px;font-weight:600}.rv figcaption span{color:var(--mu);font-weight:400}
+form{background:#fff;padding:24px 20px;max-width:640px;border-top:6px solid var(--am);color:var(--tx)}
+fieldset{border:0;padding:0;display:grid;gap:8px;margin-bottom:18px}
+legend{font:700 24px 'Bricolage Grotesque';margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid #cfd8e1;background:#fff;font-weight:500}
+form label:has(input[type=checkbox]:checked){background:var(--az);border-color:var(--az);color:#fff}
+form label:has(:focus-visible){outline:3px solid var(--am);outline-offset:2px}
+form>label[for]{display:block;font-weight:600;margin-bottom:6px}
+form input[type=text]{border:2px solid #cfd8e1;padding:0 14px;font-family:inherit;margin-bottom:16px}
+form [data-msg]{background:var(--gelo);padding:14px;font-size:15px;color:var(--mu);margin-bottom:16px}
+form .bt{width:100%}
+details{background:#fff;margin-bottom:10px;padding:4px 20px;border-left:5px solid var(--az)}
+summary{font-weight:700;padding:10px 0}details p{padding:0 0 16px;color:var(--mu)}
+.hr{display:grid;gap:28px}
+.hr table{border-collapse:collapse;width:100%}.hr td{padding:12px 0;border-bottom:1px solid #35557e}.hr td:last-child{text-align:right;font-weight:600}
+.hr address{font-style:normal;color:#cbd8e6;margin-bottom:20px;font-size:19px}
+footer{background:#081a31;color:#8da2ba;padding:28px 0 100px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .bt{width:100%;box-shadow:0 8px 24px #0006}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .pic{order:2;aspect-ratio:auto}
+ .hero .tx{padding:90px 0 90px max(20px,calc((100vw - 1160px)/2));justify-self:end;width:100%}
+ .sv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.sv:nth-child(even) .pic{order:2}
+ .sv .tx{align-self:center;padding:40px}.sv .pic{aspect-ratio:auto;min-height:420px}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .passos{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.passo{border-top:2px solid var(--am);grid-template-columns:minmax(0,1fr)}
+ .hr{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}
+}
+</style></head><body>
+<header class="hero">
+ <div class="pic" data-abre="0"><img src="img/hero.jpg" alt="Fechamento de varanda em vidro, com vista para a piscina" width="1080" height="1000"></div>
+ <div class="tx">
+  <span class="tag" data-abre="1">Vidraçaria e molduras · Belo Horizonte</span>
+  <h1 data-abre="2">Vidro e moldura bem feitos.</h1>
+  <p data-abre="3">Box, espelho, fechamento de varanda e moldura sob medida, na Cidade Nova, em Belo Horizonte.</p>
+  <div class="bts" data-abre="4" data-cta-topo><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento.">Pedir orçamento no WhatsApp</a></div>
+  <div class="nota" data-abre="5"><b>4,9</b><span>nota no Google<br>343 avaliações</span></div>
+ </div>
+</header>
+<div class="faixa"><div class="w"><span>Rua Nelson Soares de Faria, 459</span><span>Cidade Nova · Belo Horizonte</span><span>Seg a sex 10h às 19h · sáb 9h às 13h</span></div></div>
+<section id="servicos"><div class="w"><h2 class="h2">O que a Vidrocity faz</h2><p class="sub">Cada serviço abaixo está em fotos de trabalhos feitos. Toque em pedir orçamento e fale direto no WhatsApp.</p><article class="sv"><div class="pic" ><img src="img/moldura.jpg" alt="Molduras e quadros feito pela Vidrocity" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Molduras e quadros</h3><p>Moldura sob medida para quadro, pôster, quebra-cabeça e fotografia, com vidro na frente.</p><a data-btn class="bt line" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%3A%20molduras%20e%20quadros.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento</a></div></article><article class="sv"><div class="pic" ><img src="img/caixa.jpg" alt="Quadros em moldura caixa feito pela Vidrocity" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Quadros em moldura caixa</h3><p>Peças com volume, como um leque artesanal, protegidas por vidro e valorizadas na parede.</p><a data-btn class="bt line" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%3A%20quadro%20em%20moldura%20caixa.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento</a></div></article><article class="sv"><div class="pic" ><img src="img/espelho.jpg" alt="Espelhos decorados feito pela Vidrocity" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Espelhos decorados</h3><p>Espelho redondo com desenho gravado, para dar assinatura a um ambiente.</p><a data-btn class="bt line" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%3A%20espelho%20decorado.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento</a></div></article><article class="sv"><div class="pic" ><img src="img/box.jpg" alt="Box de banheiro feito pela Vidrocity" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Box de banheiro</h3><p>Box de vidro com ferragem escura, vedando o banho sem pesar no visual.</p><a data-btn class="bt line" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%3A%20box%20de%20banheiro.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento</a></div></article><article class="sv"><div class="pic" ><img src="img/varanda.jpg" alt="Fechamento em vidro feito pela Vidrocity" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Fechamento em vidro</h3><p>Cortina de vidro que fecha a varanda e deixa a vista inteira.</p><a data-btn class="bt line" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%3A%20fechamento%20de%20varanda%20em%20vidro.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento</a></div></article></div></section>
+<section class="dk"><div class="w"><h2 class="h2">Trabalhos feitos</h2><p class="sub">Detalhes de peças entregues: o acabamento aparece de perto.</p><div class="gal"><div class="g"><img src="img/g-garrafas.jpg" alt="Detalhe de moldura" loading="lazy"></div><div class="g"><img src="img/g-piscina.jpg" alt="Vista pelo vidro" loading="lazy"></div><div class="g"><img src="img/g-desenho.jpg" alt="Desenho no espelho" loading="lazy"></div><div class="g"><img src="img/g-leque.jpg" alt="Peça na moldura caixa" loading="lazy"></div><div class="g"><img src="img/g-porta.jpg" alt="Puxador do box" loading="lazy"></div><div class="g"><img src="img/g-trilho.jpg" alt="Trilho do fechamento" loading="lazy"></div></div></div></section>
+<section><div class="w"><h2 class="h2">Como funciona</h2><p class="sub">Três passos, tudo pelo WhatsApp.</p>
+ <div class="passos" style="color:var(--tx)"><div class="passo"><div><h3>Mande a mensagem</h3><p style="color:var(--mu)">Conte o que precisa e, se puder, mande uma foto do lugar ou da peça.</p></div></div>
+ <div class="passo"><div><h3>Receba o orçamento</h3><p style="color:var(--mu)">A equipe responde com as opções e os valores para o seu caso.</p></div></div>
+ <div class="passo"><div><h3>Serviço feito</h3><p style="color:var(--mu)">Combinado o orçamento, a Vidrocity faz o serviço.</p></div></div></div></div></section>
+<section class="dk"><div class="w"><h2 class="h2">Quem deu 5 estrelas</h2><p class="sub">Avaliações reais de clientes no Google, na íntegra.</p><figure class="rv" data-entra="sobe"><div class="st">★★★★★</div><blockquote><p>Gostaria de agradecer pelo excelente atendimento! Fiz um espelho com moldura e quadros para sala e fiquei muito satisfeita com o resultado. A loja oferece uma ótima variedade de molduras, com muitas opções  para escolher. Atendimento atencioso, serviço de qualidade e muito capricho. Recomendo de olhos fechados! Parabéns pelo trabalho!</p></blockquote><figcaption>Caryne C. <span>no Google</span></figcaption></figure><figure class="rv" data-entra="sobe"><div class="st">★★★★★</div><blockquote><p>Excelente experiência com a Vidrocity! Nas duas vezes em que precisei dos serviços da empresa, fui muito bem atendida, especialmente pela Rejane, que se destacou pela atenção, cordialidade, profissionalismo e, principalmente, pela confiança que depositou em mim.</p><p>Atitudes como essa fazem toda a diferença e demonstram o quanto a empresa valoriza o relacionamento com seus clientes.</p><p>Parabéns à Rejane e à equipe da Vidrocity pelo excelente atendimento! Recomendo com tranquilidade e, com certeza, voltarei sempre que precisar!</p></blockquote><figcaption>Silvana C. <span>no Google</span></figcaption></figure><figure class="rv" data-entra="sobe"><div class="st">★★★★★</div><blockquote><p>Trabalho simplesmente fantástico. A moldura foi feita com tanto capricho e cuidado, com sugestões que compuseram totalmente o quadro.</p><p>Ficou perfeito. Agradeço demais</p></blockquote><figcaption>Rodrigo N. <span>no Google</span></figcaption></figure><figure class="rv" data-entra="sobe"><div class="st">★★★★★</div><blockquote><p>A Rejane é uma pessoa excepcional! Queridíssima, supercomunicativa, atenciosa e sempre muito tranquila e aberta ao diálogo para resolver o que for preciso.</p><p>Faz quadros lindíssimos, e o capricho é perceptível em cada detalhe, tanto no trabalho quanto na entrega. É daquelas profissionais que fazem tudo com dedicação e carinho, e isso faz toda a diferença!</p><p>Comprem sem medo! Indico de olhos fechados!</p><p>Se o mundo tivesse mais pessoas assim, dispostas a conversar, dialogar, ouvir e atender com tanta humanidade, certamente seria um lugar muito melhor. É muito bom encontrar pessoas que entendem que um bom atendimento vai muito além de simplesmente vender ou entregar um produto.</p><p>Sucesso sempre, Rejane! Você merece todo reconhecimento!</p></blockquote><figcaption>Gloriart <span>no Google</span></figcaption></figure><figure class="rv" data-entra="sobe"><div class="st">★★★★★</div><blockquote><p>Se você precisa emoldurar alguma imagem ou produzir um quadro, ESSE É O LUGAR CERTO! A Rejane atende super bem, orienta, direciona e ajuda a encontrar as melhores opções para cada necessidade. As molduras são lindas, de excelente qualidade, e o acabamento é impecável. Dá para perceber o cuidado em cada detalhe e o capricho na entrega. Além de oferecer um trabalho de qualidade, ela faz questão de proporcionar uma experiência agradável do início ao fim. Recomendo de olhos fechados! É aquele tipo de profissional que conquista não só pelo trabalho, mas também pela forma como atende. Vale muito a pena!</p></blockquote><figcaption>Karla Z. <span>no Google</span></figcaption></figure></div></section>
+<section><div class="w"><h2 class="h2">Monte o pedido de orçamento</h2><p class="sub">Marque o que precisa e envie. A mensagem já vai escrita no WhatsApp.</p>
+<form data-pedido="5531989225800" data-oi="Oi, Vidrocity! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>O que você precisa?</legend><label><input type="checkbox" value="molduras e quadros" checked>Molduras e quadros</label><label><input type="checkbox" value="quadro em moldura caixa">Quadros em moldura caixa</label><label><input type="checkbox" value="espelho decorado">Espelhos decorados</label><label><input type="checkbox" value="box de banheiro">Box de banheiro</label><label><input type="checkbox" value="fechamento de varanda em vidro">Fechamento em vidro</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Cidade Nova, box de 1,20 m">
+<p data-msg aria-live="polite">Oi, Vidrocity! Vim pelo site e quero pedir um orçamento.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5531989225800" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="dk"><div class="w"><h2 class="h2">Dúvidas</h2><p class="sub">O básico, sem enrolação.</p>
+<details style="color:var(--tx)"><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (31) 98922-5800. Conte o que precisa e mande uma foto, se tiver.</p></details>
+<details style="color:var(--tx)"><summary>Onde fica a loja?</summary><p>Rua Nelson Soares de Faria, 459, Cidade Nova, Belo Horizonte.</p></details>
+<details style="color:var(--tx)"><summary>Qual o horário de atendimento?</summary><p>Segunda a sexta, das 10h às 19h. Sábado, das 9h às 13h. Domingo fechado.</p></details>
+<details style="color:var(--tx)"><summary>Fazem moldura para quadro e espelho?</summary><p>Sim. Molduras e quadros são parte do trabalho da loja, como nas fotos desta página.</p></details>
+<details style="color:var(--tx)"><summary>Quanto custa?</summary><p>Depende da medida e do material. Pergunte no WhatsApp.</p></details></div></section>
+<section><div class="w hr" style="color:var(--tx)"><div><h2 class="h2">Horário e endereço</h2><address style="color:var(--tx)">Rua Nelson Soares de Faria, 459<br>Cidade Nova, Belo Horizonte - MG<br>CEP 31140-970</address><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5531989225800">Chamar no WhatsApp</a></div>
+<table style="color:var(--tx)"><tr><td>Segunda a sexta</td><td>10h às 19h</td></tr><tr><td>Sábado</td><td>9h às 13h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></section>
+<footer><div class="w">Vidraçaria e Molduras Vidrocity · Belo Horizonte, MG</div></footer>
+<div class="fixo" id="fx"><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5531989225800?text=Oi%2C%20Vidrocity!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento.">Pedir orçamento no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
